@@ -1,0 +1,16 @@
+APPLICATION=sqlite
+PROFILE=P6
+IMAGE=sha256:7c5dee00d6ccf80cd7215b1dd96c7466da6161e439e9364f09a82f59146770b6
+23ab9773803cdb5be91805b3900182f8f72af66a468907b507fd3d1d89fd9c87  /opt/seccomp-campaign/profiles/sqlite/P6.json
+Runtime error near line 4: disk I/O error (10)
+fchown(4</tmp/test.db-journal>, 0, 0)   = -1 ENOSYS (Function not implemented)
+fchown(4</tmp/test.db-wal>, 0, 0)       = -1 ENOSYS (Function not implemented)
+fchown(5</tmp/test.db-shm>, 0, 0)       = -1 ENOSYS (Function not implemented)
+ftruncate(5</tmp/test.db-shm>, 3)       = -1 ENOSYS (Function not implemented)
+fchown(5</tmp/test.db-shm>, 0, 0)       = -1 ENOSYS (Function not implemented)
+ftruncate(5</tmp/test.db-shm>, 3)       = -1 ENOSYS (Function not implemented)
++++ exited with 1 +++
+wal
+APP_EXIT=1
+FUNCTIONAL=FAIL
+LAUNCHER_EXIT=1

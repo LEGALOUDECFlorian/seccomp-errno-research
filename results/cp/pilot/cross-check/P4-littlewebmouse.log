@@ -1,0 +1,23 @@
+APPLICATION=cp
+PROFILE=P4
+IMAGE=sha256:9819cb25e7949f1db333aa41f27a96883eda811ae50ee321b31dcee380a8397d
+6fd8198d3e43329631a5fb9656143bce57a72f06d5a4e2e28f25ab163ac6edd9  /opt/seccomp-campaign/profiles/cp/P4.json
+'/tmp/source' -> '/tmp/destination'
+copy offload: yes, reflink: unsupported, sparse detection: no
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 1024)                    = 352
+read(3, "", 1024)                       = 0
+ioctl(4, BTRFS_IOC_CLONE or FICLONE, 3) = -1 ENOSYS (Function not implemented)
+copy_file_range(3, NULL, 4, NULL, 9223372035781033984, 0) = 4194304
+copy_file_range(3, NULL, 4, NULL, 9223372035781033984, 0) = 0
+write(1, ""..., 98)                     = 98
++++ exited with 0 +++
+APP_EXIT=0
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/source
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/destination
+FUNCTIONAL=PASS
+LAUNCHER_EXIT=0

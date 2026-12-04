@@ -1,0 +1,55 @@
+APPLICATION=cp
+PROFILE=P5
+IMAGE=sha256:9819cb25e7949f1db333aa41f27a96883eda811ae50ee321b31dcee380a8397d
+59bacee29237dabc6a27438e1294e9a566ba7298e20f44640bf863edea6f6cc7  /opt/seccomp-campaign/profiles/cp/P5.json
+'/tmp/source' -> '/tmp/destination'
+copy offload: unsupported, reflink: unsupported, sparse detection: no
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 1024)                    = 352
+read(3, "", 1024)                       = 0
+ioctl(4, BTRFS_IOC_CLONE or FICLONE, 3) = -1 EOPNOTSUPP (Operation not supported)
+copy_file_range(3, NULL, 4, NULL, 9223372035781033984, 0) = -1 ENOSYS (Function not implemented)
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, ""..., 262144)                  = 262144
+write(4, ""..., 262144)                 = 262144
+read(3, "", 262144)                     = 0
+write(1, ""..., 106)                    = 106
++++ exited with 0 +++
+APP_EXIT=0
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/source
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/destination
+FUNCTIONAL=PASS
+LAUNCHER_EXIT=0

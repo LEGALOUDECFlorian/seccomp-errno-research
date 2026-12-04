@@ -1,0 +1,16 @@
+APPLICATION=sqlite
+PROFILE=P2
+IMAGE=sha256:7c5dee00d6ccf80cd7215b1dd96c7466da6161e439e9364f09a82f59146770b6
+2cb26769734de79993e6d84c86fbec908faf4f8b57a59148c0e4c61c5ef9d305  /opt/seccomp-campaign/profiles/sqlite/P2.json
+Runtime error near line 4: disk I/O error (10)
+fchown(4</tmp/test.db-journal>, 0, 0)   = 0
+fchown(4</tmp/test.db-wal>, 0, 0)       = 0
+fchown(5</tmp/test.db-shm>, 0, 0)       = 0
+ftruncate(5</tmp/test.db-shm>, 3)       = -1 EPERM (Operation not permitted)
+fchown(5</tmp/test.db-shm>, 0, 0)       = 0
+ftruncate(5</tmp/test.db-shm>, 3)       = -1 EPERM (Operation not permitted)
++++ exited with 1 +++
+wal
+APP_EXIT=1
+FUNCTIONAL=FAIL
+LAUNCHER_EXIT=1

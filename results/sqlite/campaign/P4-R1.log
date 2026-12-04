@@ -1,0 +1,23 @@
+APPLICATION=sqlite
+PROFILE=P4
+IMAGE=sha256:7c5dee00d6ccf80cd7215b1dd96c7466da6161e439e9364f09a82f59146770b6
+13e6d25eba7d2cd2d84e2b9b4863083ef9f7da47ffcf9bb6f9b8cc917f0e54b8  /opt/seccomp-campaign/profiles/sqlite/P4.json
+fchown(4</tmp/test.db-journal>, 0, 0)   = -1 ENOSYS (Function not implemented)
+fchown(4</tmp/test.db-wal>, 0, 0)       = -1 ENOSYS (Function not implemented)
+fchown(5</tmp/test.db-shm>, 0, 0)       = -1 ENOSYS (Function not implemented)
+ftruncate(5</tmp/test.db-shm>, 3)       = 0
+ftruncate(3</tmp/test.db>, 1376256)     = 0
+ftruncate(4</tmp/test.db-wal>, 0)       = 0
++++ exited with 0 +++
+wal
+1000
+0|0|0
+ok
+APP_EXIT=0
+REOPEN_EXIT=0
+1000
+500500
+ok
+DB_OWNER_MODE=0:0 644
+FUNCTIONAL=PASS
+LAUNCHER_EXIT=0

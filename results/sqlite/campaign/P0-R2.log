@@ -1,0 +1,23 @@
+APPLICATION=sqlite
+PROFILE=P0
+IMAGE=sha256:7c5dee00d6ccf80cd7215b1dd96c7466da6161e439e9364f09a82f59146770b6
+f3dea257ba5044a23685dee9c72f76f076370e398e8d6dadab8ffaae894121bc  /opt/seccomp-campaign/profiles/sqlite/P0.json
+fchown(4</tmp/test.db-journal>, 0, 0)   = 0
+fchown(4</tmp/test.db-wal>, 0, 0)       = 0
+fchown(5</tmp/test.db-shm>, 0, 0)       = 0
+ftruncate(5</tmp/test.db-shm>, 3)       = 0
+ftruncate(3</tmp/test.db>, 1376256)     = 0
+ftruncate(4</tmp/test.db-wal>, 0)       = 0
++++ exited with 0 +++
+wal
+1000
+0|0|0
+ok
+APP_EXIT=0
+REOPEN_EXIT=0
+1000
+500500
+ok
+DB_OWNER_MODE=0:0 644
+FUNCTIONAL=PASS
+LAUNCHER_EXIT=0

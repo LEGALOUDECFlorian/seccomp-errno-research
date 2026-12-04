@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+.idea/
+results-reproduction/
+
+reproduction-cross-check.*/
+reproduction-campaign.*/

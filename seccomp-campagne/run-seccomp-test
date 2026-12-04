@@ -1,0 +1,21 @@
+#!/bin/bash
+# Lanceur commun : uniquement les deux applications et les neuf profils prévus.
+set -eu
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin
+unset DOCKER_HOST DOCKER_CONTEXT DOCKER_CONFIG DOCKER_CERT_PATH DOCKER_TLS_VERIFY
+[[ $# == 2 ]] || { echo 'Usage: run-seccomp-test cp|sqlite P0..P8' >&2; exit 64; }
+app=$1
+profile=$2
+[[ $profile =~ ^P[0-8]$ ]] || exit 64
+root=/opt/seccomp-campaign
+case "$app" in
+  cp) image=sha256:9819cb25e7949f1db333aa41f27a96883eda811ae50ee321b31dcee380a8397d; mounts=() ;;
+  sqlite) image=sha256:7c5dee00d6ccf80cd7215b1dd96c7466da6161e439e9364f09a82f59146770b6; mounts=(--mount "type=bind,src=$root/workload.sql,dst=/tmp/workload.sql,readonly") ;;
+  *) exit 64 ;;
+esac
+printf 'APPLICATION=%s\nPROFILE=%s\nIMAGE=%s\n' "$app" "$profile" "$image"
+sha256sum "$root/profiles/$app/$profile.json"
+# Le script exécuté dans le conteneur est une copie protégée, pas un fichier partagé.
+exec /usr/bin/docker --host unix:///var/run/docker.sock run --rm --pull=never --network none \
+  --security-opt "seccomp=$root/profiles/$app/$profile.json" \
+  "${mounts[@]}" "$image" /bin/sh -c "$(cat "$root/$app-test.sh")"

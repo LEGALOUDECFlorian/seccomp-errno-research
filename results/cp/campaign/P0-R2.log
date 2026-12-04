@@ -1,0 +1,23 @@
+APPLICATION=cp
+PROFILE=P0
+IMAGE=sha256:9819cb25e7949f1db333aa41f27a96883eda811ae50ee321b31dcee380a8397d
+f3dea257ba5044a23685dee9c72f76f076370e398e8d6dadab8ffaae894121bc  /opt/seccomp-campaign/profiles/cp/P0.json
+'/tmp/source' -> '/tmp/destination'
+copy offload: yes, reflink: unsupported, sparse detection: no
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 832)                     = 832
+read(3, ""..., 1024)                    = 352
+read(3, "", 1024)                       = 0
+ioctl(4, BTRFS_IOC_CLONE or FICLONE, 3) = -1 EOPNOTSUPP (Operation not supported)
+copy_file_range(3, NULL, 4, NULL, 9223372035781033984, 0) = 4194304
+copy_file_range(3, NULL, 4, NULL, 9223372035781033984, 0) = 0
+write(1, ""..., 98)                     = 98
++++ exited with 0 +++
+APP_EXIT=0
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/source
+2b07811057df887086f06a67edc6ebf911de8b6741156e7a2eb1416a4b8b1b2e  /tmp/destination
+FUNCTIONAL=PASS
+LAUNCHER_EXIT=0
